@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# Lote A 2026-12-22: superficie publica da Caracol Lab anunciada a robo.
+Sitemap: https://pdv-rust.caracore.com.br/sitemap.xml

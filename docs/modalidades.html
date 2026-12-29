@@ -12,6 +12,11 @@
     <meta property="og:url" content="https://pdv-rust.caracore.com.br/modalidades.html">
     <meta property="og:locale" content="pt_BR">
     <link rel="canonical" href="https://pdv-rust.caracore.com.br/modalidades.html">
+    <meta property="og:image" content="https://pdv-rust.caracore.com.br/assets/img/screenshot-caixa.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="800">
+    <meta property="og:site_name" content="CaraCore PDV Rust">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#0b1f3a">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
@@ -19,13 +24,15 @@
     <link rel="stylesheet" href="assets/css/pdv-rust-theme.css">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
-    <link rel="stylesheet" href="assets/css/tailwind.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/pwa/icon.svg">
+    <link rel="stylesheet" href="assets/vendor/tailwind.css">
 </head>
 <body class="smooth-scroll bg-gray-50">
     <nav class="breadcrumb container mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-sm text-gray-600" aria-label="Navegação institucional">
-        <a href="https://www.caracore.com.br/" class="hover:text-amber-700">Cara Core Informática</a>
+        <a href="https://www.caracore.com.br/" class="hover:text-emerald-700">Cara Core Informática</a>
         <span> · </span>
-        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-amber-700" rel="noopener">Portfólio</a>
+        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-emerald-700" rel="noopener">Portfólio</a>
         <span> · </span>
         <span class="text-gray-900">CaraCore PDV Rust (piloto)</span>
     </nav>
@@ -38,7 +45,7 @@
                     <div class="min-w-0">
                         <p class="text-base sm:text-xl font-bold text-gray-900 leading-tight xl:whitespace-nowrap">CaraCore PDV Rust (piloto)</p>
                         <div class="flex flex-wrap items-center gap-2 mt-1">
-                            <span class="pilot-badge">PILOTO v0.1.4</span>
+                            <span class="selo selo-piloto">PILOTO v0.1.4</span>
                             <span class="text-xs text-gray-600">Caixa offline no Windows · piloto</span>
                         </div>
                     </div>
@@ -46,14 +53,14 @@
                 <button id="mobile-menu-button" class="xl:hidden text-gray-700 p-2 shrink-0" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
             </div>
             <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 shadow-lg p-4 flex-col gap-3 xl:static xl:flex xl:bg-transparent xl:border-0 xl:shadow-none xl:p-0 xl:pb-3 xl:flex-row xl:flex-wrap xl:items-center xl:justify-center xl:gap-x-5 xl:gap-y-2">
-                <a href="index.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Início</a>
-                <a href="produto.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Produto</a>
-                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Demonstração</a>
-                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Local e rede</a>
-                <a href="mercado.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Para sua loja</a>
-                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Tecnologia</a>
-                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Transparência</a>
-                <a href="download.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Formatos</a>
+                <a href="index.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Início</a>
+                <a href="produto.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Produto</a>
+                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Demonstração</a>
+                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Local e rede</a>
+                <a href="mercado.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Para sua loja</a>
+                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Tecnologia</a>
+                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Transparência</a>
+                <a href="download.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Formatos</a>
                 <a href="mailto:suporte@caracore.com.br?subject=Feedback%20piloto%20PDV%20Rust" class="cta-link text-sm font-medium transition">Quero participar / dar feedback</a>
                 <a href="download.html" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Baixar piloto</a>
             </div>
@@ -68,12 +75,12 @@
     <section class="portal-hero rust-hero rust-bg text-white py-12 md:py-16">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center">
-                <div class="flex justify-center mb-4"><span class="pilot-badge">PILOTO v0.1.4</span></div>
-                <p class="text-sm uppercase tracking-wide text-amber-100 mb-3">Como usar · local e rede</p>
+                <div class="flex justify-center mb-4"><span class="selo selo-piloto">PILOTO v0.1.4</span></div>
+                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Como usar · local e rede</p>
                 <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">Comece pequeno. Cresça sem trocar de PDV.</h1>
-                <p class="text-lg md:text-xl text-amber-50 mb-8">Um único programa para a loja: primeiro <strong>no seu computador</strong>, depois — se abrir mais caixas — <strong>na rede da loja</strong>. Sem migração, sem “outro sistema”.</p>
+                <p class="text-lg md:text-xl text-green-50 mb-8">Um único programa para a loja: primeiro <strong>no seu computador</strong>, depois — se abrir mais caixas — <strong>na rede da loja</strong>. Sem migração, sem “outro sistema”.</p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                    <a href="download.html" class="inline-flex items-center justify-center bg-white text-amber-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition shadow-lg">Baixar piloto</a>
+                    <a href="download.html" class="inline-flex items-center justify-center bg-white text-emerald-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-emerald-50 transition shadow-lg">Baixar piloto</a>
                     <a href="demonstracao.html" class="inline-flex items-center justify-center border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/10 transition">Ver telas</a>
                 </div>
             </div>
@@ -85,11 +92,11 @@
             <section class="card p-6 md:p-8">
                 <p class="text-lg md:text-xl font-semibold text-gray-900 text-center mb-6">O diferencial CaraCore: <em>você não compra dois produtos</em> — evolui no mesmo PDV quando a loja cresce.</p>
                 <div class="grid md:grid-cols-2 gap-4">
-                    <article class="rounded-xl border-2 border-amber-300 bg-white p-6" id="local">
+                    <article class="rounded-xl border-2 border-emerald-300 bg-white p-6" id="local">
                         <div class="flex items-start gap-3 mb-3">
-                            <span class="text-2xl text-amber-700" aria-hidden="true"><i class="fas fa-desktop"></i></span>
+                            <span class="text-2xl text-emerald-700" aria-hidden="true"><i class="fas fa-desktop"></i></span>
                             <div>
-                                <p class="text-xs uppercase tracking-wide text-amber-700 font-semibold">Para começar hoje</p>
+                                <p class="text-xs uppercase tracking-wide text-emerald-700 font-semibold">Para começar hoje</p>
                                 <h2 class="text-xl font-bold text-gray-900">PDV Local</h2>
                                 <p class="text-sm text-gray-600">Venda mesmo quando a internet cai — zero filas por queda de link.</p>
                             </div>
@@ -99,16 +106,16 @@
                             <li>Dados no PC da loja — sem nuvem obrigatória.</li>
                             <li>Ideal para MEI, quiosque e loja de bairro com um balcão.</li>
                         </ul>
-                        <p class="text-sm mb-4"><a class="text-amber-700 font-medium hover:underline" href="transparencia.html#edicao-gratuita">Limites e transparência do piloto →</a></p>
+                        <p class="text-sm mb-4"><a class="text-emerald-700 font-medium hover:underline" href="transparencia.html#edicao-gratuita">Limites e transparência do piloto →</a></p>
                         <div class="flex flex-col sm:flex-row gap-2">
                             <a href="download.html" class="inline-flex items-center justify-center cta-btn text-white px-5 py-2.5 rounded-lg font-semibold hover:shadow-lg transition">Baixar piloto</a>
-                            <a href="primeiros-passos.html" class="inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-amber-50 transition">Primeiros passos</a>
+                            <a href="primeiros-passos.html" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-emerald-50 transition">Primeiros passos</a>
                         </div>
                     </article>
 
                     <article class="rounded-xl border border-gray-200 bg-white p-6" id="rede">
                         <div class="flex items-start gap-3 mb-3">
-                            <span class="text-2xl text-amber-700" aria-hidden="true"><i class="fas fa-network-wired"></i></span>
+                            <span class="text-2xl text-emerald-700" aria-hidden="true"><i class="fas fa-network-wired"></i></span>
                             <div>
                                 <p class="text-xs uppercase tracking-wide text-gray-500 font-semibold">Quando a loja cresce</p>
                                 <h2 class="text-xl font-bold text-gray-900">PDV na Rede</h2>
@@ -121,7 +128,7 @@
                             <li>Indicador “Sync loja” — o operador sabe na hora se falta enviar algo.</li>
                         </ul>
                         <div class="flex flex-col sm:flex-row gap-2">
-                            <a href="mailto:suporte@caracore.com.br?subject=PDV%20na%20rede%20-%20proposta" class="inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-amber-50 transition">Falar com a Cara Core</a>
+                            <a href="mailto:suporte@caracore.com.br?subject=PDV%20na%20rede%20-%20proposta" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-emerald-50 transition">Falar com a Cara Core</a>
                             <a href="mercado.html#precos" class="inline-flex items-center justify-center border-2 border-gray-300 text-gray-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-gray-50 transition">Ver planos</a>
                         </div>
                     </article>
@@ -130,7 +137,7 @@
 
             <section class="card p-6 md:p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">Telas do produto</h2>
-                <p class="text-gray-600">Tour interativo com capturas reais: <a class="text-amber-700 font-medium hover:underline" href="demonstracao.html">Demonstração em 4 passos →</a></p>
+                <p class="text-gray-600">Tour interativo com capturas reais: <a class="text-emerald-700 font-medium hover:underline" href="demonstracao.html">Demonstração em 4 passos →</a></p>
             </section>
 
             <section class="card p-6 md:p-8">
@@ -140,13 +147,13 @@
                     <div class="rounded-lg border border-gray-200 bg-gray-50 p-4"><strong class="block text-gray-900 mb-1">Central da loja</strong><span class="text-sm text-gray-600">Um PC na loja reúne vendas e catálogo — relatórios sem depender da nuvem o tempo todo.</span></div>
                     <div class="rounded-lg border border-gray-200 bg-gray-50 p-4"><strong class="block text-gray-900 mb-1">Sincronização</strong><span class="text-sm text-gray-600">Quando a rede estiver boa, tudo se alinha sozinho entre caixas e central.</span></div>
                 </div>
-                <p class="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">Modo rede validado em laboratório · implantação em loja com acompanhamento Cara Core.</p>
+                <p class="rounded-lg border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-900">Modo rede validado em laboratório · implantação em loja com acompanhamento Cara Core.</p>
                 <p class="mt-3 text-sm text-gray-600">Nuvem corporativa multi-loja: evolução planejada — não é obrigatória para começar na rede local.</p>
             </section>
 
             <section class="card p-6 md:p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">Dados na sua loja</h2>
-                <p class="text-gray-600">Vendas e caixa ficam no computador local; backup e privacidade em <a class="text-amber-700 font-medium hover:underline" href="transparencia.html#dados-e-privacidade">Transparência</a>.</p>
+                <p class="text-gray-600">Vendas e caixa ficam no computador local; backup e privacidade em <a class="text-emerald-700 font-medium hover:underline" href="transparencia.html#dados-e-privacidade">Transparência</a>.</p>
             </section>
 
             <section class="card p-6 md:p-8">
@@ -157,10 +164,10 @@
                             <tr><th scope="col">Pergunta</th><th scope="col">PDV Local</th><th scope="col">PDV na Rede</th></tr>
                         </thead>
                         <tbody>
-                            <tr><th scope="row" class="text-left">Para quem é</th><td class="bg-amber-50">MEI · 1 balcão · primeiro PDV</td><td class="bg-amber-50">2+ caixas · gestor central</td></tr>
+                            <tr><th scope="row" class="text-left">Para quem é</th><td class="bg-emerald-50">MEI · 1 balcão · primeiro PDV</td><td class="bg-emerald-50">2+ caixas · gestor central</td></tr>
                             <tr><th scope="row" class="text-left">Precisa servidor?</th><td>Não</td><td>Sim — PC central na loja</td></tr>
                             <tr><th scope="row" class="text-left">Internet para vender</th><td>Não precisa</td><td>Não no balcão</td></tr>
-                            <tr><th scope="row" class="text-left">Como começar</th><td><a class="text-amber-700 font-medium hover:underline" href="download.html">Baixar instalador</a></td><td>Mesmo app + projeto com suporte</td></tr>
+                            <tr><th scope="row" class="text-left">Como começar</th><td><a class="text-emerald-700 font-medium hover:underline" href="download.html">Baixar instalador</a></td><td>Mesmo app + projeto com suporte</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -176,7 +183,7 @@
                 </div>
                 <div class="mt-6 flex flex-col sm:flex-row gap-3">
                     <a href="download.html" class="inline-flex items-center justify-center cta-btn text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">Baixar piloto</a>
-                    <a href="mailto:suporte@caracore.com.br?subject=PDV%20na%20rede" class="inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-6 py-3 rounded-lg font-semibold hover:bg-amber-50 transition">Falar sobre PDV na Rede</a>
+                    <a href="mailto:suporte@caracore.com.br?subject=PDV%20na%20rede" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Falar sobre PDV na Rede</a>
                 </div>
             </section>
 
@@ -187,9 +194,9 @@
                     <details class="rounded-lg border border-gray-200 bg-gray-50 p-4">
                         <summary class="font-semibold text-gray-900 cursor-pointer">Documentação e release</summary>
                         <ul class="list-disc pl-5 mt-3 space-y-1 text-sm text-gray-700">
-                            <li><a class="text-amber-700 font-medium hover:underline" href="https://wiki.caracore.com.br/projeto-pdv-rust.html" rel="noopener">Wiki — projeto PDV Rust</a></li>
-                            <li><a class="text-amber-700 font-medium hover:underline" href="transparencia.html">Transparência, SHA256 e piloto</a></li>
-                            <li><a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4" rel="noopener noreferrer">Tag v0.1.4 (GitHub)</a></li>
+                            <li><a class="text-emerald-700 font-medium hover:underline" href="https://wiki.caracore.com.br/projeto-pdv-rust.html" rel="noopener">Wiki — projeto PDV Rust</a></li>
+                            <li><a class="text-emerald-700 font-medium hover:underline" href="transparencia.html">Transparência, SHA256 e piloto</a></li>
+                            <li><a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4" rel="noopener noreferrer">Tag v0.1.4 (GitHub)</a></li>
                         </ul>
                     </details>
                     <details class="rounded-lg border border-gray-200 bg-gray-50 p-4">
@@ -197,14 +204,14 @@
                         <ul class="list-disc pl-5 mt-3 space-y-1 text-sm text-gray-700">
                             <li>Windows 10/11 x64, WebView2 Runtime</li>
                             <li>Dados: <code>%APPDATA%\caracore-pdv\</code> (SQLite local)</li>
-                            <li>Ver <a class="text-amber-700 font-medium hover:underline" href="primeiros-passos.html">Primeiros passos</a> e <a class="text-amber-700 font-medium hover:underline" href="download.html">formatos de instalador</a></li>
+                            <li>Ver <a class="text-emerald-700 font-medium hover:underline" href="primeiros-passos.html">Primeiros passos</a> e <a class="text-emerald-700 font-medium hover:underline" href="download.html">formatos de instalador</a></li>
                         </ul>
                     </details>
                     <details class="rounded-lg border border-gray-200 bg-gray-50 p-4">
                         <summary class="font-semibold text-gray-900 cursor-pointer">Arquitetura e sincronização</summary>
                         <div class="mt-3 text-sm text-gray-700 space-y-2">
                             <p>Modo local: <code>standalone</code> + SQLite WAL (Write-Ahead Logging). Modo rede: papéis <code>caixa</code> e <code>servidor_loja</code>, fila de sync local assíncrona baseada em UUIDs únicos, suporte híbrido a SQLite nos caixas e PostgreSQL na central da loja — validado em laboratório.</p>
-                            <p>Diagrama do ecossistema (quatro camadas): <a class="text-amber-700 font-medium hover:underline" href="rust-tauri.html#ecosistema">Tecnologia →</a></p>
+                            <p>Diagrama do ecossistema (quatro camadas): <a class="text-emerald-700 font-medium hover:underline" href="rust-tauri.html#ecosistema">Tecnologia →</a></p>
                             <p>Roadmap: nuvem corporativa multi-loja é evolução planejada, não requisito da rede local.</p>
                         </div>
                     </details>

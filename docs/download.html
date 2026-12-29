@@ -12,6 +12,11 @@
     <meta property="og:url" content="https://pdv-rust.caracore.com.br/download.html">
     <meta property="og:locale" content="pt_BR">
     <link rel="canonical" href="https://pdv-rust.caracore.com.br/download.html">
+    <meta property="og:image" content="https://pdv-rust.caracore.com.br/assets/img/screenshot-caixa.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="800">
+    <meta property="og:site_name" content="CaraCore PDV Rust">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#0b1f3a">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
@@ -19,13 +24,15 @@
     <link rel="stylesheet" href="assets/css/pdv-rust-theme.css">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
-    <link rel="stylesheet" href="assets/css/tailwind.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/pwa/icon.svg">
+    <link rel="stylesheet" href="assets/vendor/tailwind.css">
 </head>
 <body class="smooth-scroll bg-gray-50">
     <nav class="breadcrumb container mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-sm text-gray-600" aria-label="Navegação institucional">
-        <a href="https://www.caracore.com.br/" class="hover:text-amber-700">Cara Core Informática</a>
+        <a href="https://www.caracore.com.br/" class="hover:text-emerald-700">Cara Core Informática</a>
         <span> · </span>
-        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-amber-700" rel="noopener">Portfólio</a>
+        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-emerald-700" rel="noopener">Portfólio</a>
         <span> · </span>
         <span class="text-gray-900">CaraCore PDV Rust (piloto)</span>
     </nav>
@@ -38,7 +45,7 @@
                     <div class="min-w-0">
                         <p class="text-base sm:text-xl font-bold text-gray-900 leading-tight xl:whitespace-nowrap">CaraCore PDV Rust (piloto)</p>
                         <div class="flex flex-wrap items-center gap-2 mt-1">
-                            <span class="pilot-badge">PILOTO v0.1.4</span>
+                            <span class="selo selo-piloto">PILOTO v0.1.4</span>
                             <span class="text-xs text-gray-600">Caixa offline no Windows · piloto</span>
                         </div>
                     </div>
@@ -46,14 +53,14 @@
                 <button id="mobile-menu-button" class="xl:hidden text-gray-700 p-2 shrink-0" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
             </div>
             <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 shadow-lg p-4 flex-col gap-3 xl:static xl:flex xl:bg-transparent xl:border-0 xl:shadow-none xl:p-0 xl:pb-3 xl:flex-row xl:flex-wrap xl:items-center xl:justify-center xl:gap-x-5 xl:gap-y-2">
-                <a href="index.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Início</a>
-                <a href="produto.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Produto</a>
-                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Demonstração</a>
-                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Local e rede</a>
-                <a href="mercado.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Para sua loja</a>
-                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Tecnologia</a>
-                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Transparência</a>
-                <a href="download.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Formatos</a>
+                <a href="index.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Início</a>
+                <a href="produto.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Produto</a>
+                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Demonstração</a>
+                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Local e rede</a>
+                <a href="mercado.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Para sua loja</a>
+                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Tecnologia</a>
+                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Transparência</a>
+                <a href="download.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Formatos</a>
                 <a href="mailto:suporte@caracore.com.br?subject=Feedback%20piloto%20PDV%20Rust" class="cta-link text-sm font-medium transition">Quero participar / dar feedback</a>
                 <a href="#arquivos" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Baixar piloto</a>
             </div>
@@ -68,12 +75,12 @@
     <section class="portal-hero rust-hero rust-bg text-white py-12 md:py-16">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center">
-                <div class="flex justify-center mb-4"><span class="pilot-badge">PILOTO v0.1.4</span></div>
-                <p class="text-sm uppercase tracking-wide text-amber-100 mb-3">Download oficial · tag v0.1.4</p>
+                <div class="flex justify-center mb-4"><span class="selo selo-piloto">PILOTO v0.1.4</span></div>
+                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Download oficial · tag v0.1.4</p>
                 <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">Baixar o piloto (Windows)</h1>
-                <p class="text-lg md:text-xl text-amber-50 mb-8">Escolha o arquivo da sua loja. Recomendado: instalador NSIS. Linux e macOS <strong>não estão nesta tag</strong>.</p>
+                <p class="text-lg md:text-xl text-green-50 mb-8">Escolha o arquivo da sua loja. Recomendado: instalador NSIS. Linux e macOS <strong>não estão nesta tag</strong>.</p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                    <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64-setup.exe" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-amber-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition shadow-lg">Baixar NSIS</a>
+                    <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64-setup.exe" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-white text-emerald-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-emerald-50 transition shadow-lg">Baixar NSIS</a>
                     <a href="primeiros-passos.html" class="inline-flex items-center justify-center border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/10 transition">Primeiros passos</a>
                 </div>
             </div>
@@ -87,8 +94,8 @@
                 <p class="text-gray-600 mb-6">Somente Windows x64 · tag <strong>v0.1.4</strong>. O SHA-256 está em cada card e na tabela abaixo — sem depender de JavaScript.</p>
 
                 <div class="grid md:grid-cols-3 gap-4">
-                    <article class="rounded-xl border-2 border-amber-300 bg-white p-6 flex flex-col">
-                        <span class="pilot-badge self-start mb-3">Recomendado</span>
+                    <article class="rounded-xl border-2 border-emerald-300 bg-white p-6 flex flex-col">
+                        <span class="selo-badge self-start mb-3">Recomendado</span>
                         <h3 class="text-lg font-bold text-gray-900">NSIS — lojista</h3>
                         <p class="text-sm text-gray-600 mt-1 mb-3">Assistente em português. Use este se for instalar no PC do caixa.</p>
                         <p class="text-xs text-gray-500 mb-4"><strong>Público:</strong> loja · <strong>Tamanho:</strong> 6,4&nbsp;MB</p>
@@ -101,7 +108,7 @@
                         <h3 class="text-lg font-bold text-gray-900">MSI pt-BR</h3>
                         <p class="text-sm text-gray-600 mt-1 mb-3">Pacote para implantação padronizada em vários PCs.</p>
                         <p class="text-xs text-gray-500 mb-4"><strong>Público:</strong> TI · <strong>Tamanho:</strong> 10,5&nbsp;MB</p>
-                        <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64_pt-BR.msi" rel="noopener noreferrer" class="mt-auto inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-6 py-3 rounded-lg font-semibold hover:bg-amber-50 transition">Baixar MSI</a>
+                        <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64_pt-BR.msi" rel="noopener noreferrer" class="mt-auto inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Baixar MSI</a>
                         <p class="mt-3 text-[11px] leading-relaxed text-gray-500 break-all">SHA256: 3ca603f0739f5870335a83144dda17fedf43282137bef8b81849248e62a97d1c</p>
                     </article>
 
@@ -110,7 +117,7 @@
                         <h3 class="text-lg font-bold text-gray-900">ZIP — sem instalar</h3>
                         <p class="text-sm text-gray-600 mt-1 mb-3">Extraia a pasta e rode o executável. Inclui LEIA-ME e SHA256SUMS.</p>
                         <p class="text-xs text-gray-500 mb-4"><strong>Público:</strong> teste rápido · <strong>Tamanho:</strong> 6,0&nbsp;MB</p>
-                        <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore-PDV-v0.1.4-windows.zip" rel="noopener noreferrer" class="mt-auto inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-6 py-3 rounded-lg font-semibold hover:bg-amber-50 transition">Baixar ZIP</a>
+                        <a href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore-PDV-v0.1.4-windows.zip" rel="noopener noreferrer" class="mt-auto inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Baixar ZIP</a>
                         <p class="mt-3 text-[11px] leading-relaxed text-gray-500 break-all">SHA256: 7d9cf69879eef8e12fd4972fcc3aaa5dc494df8630fa8554797bf47a98233a37</p>
                     </article>
                 </div>
@@ -122,29 +129,29 @@
                     <div>
                         <h2 class="text-2xl font-bold text-gray-900 mb-2">O Windows pode avisar no primeiro uso</h2>
                         <p class="text-gray-600">É normal no piloto: o instalador ainda não tem certificado de assinatura de código. Se o arquivo veio desta página e o SHA-256 bate, pode continuar.</p>
-                        <p class="mt-4 text-sm"><a class="text-amber-700 font-medium hover:underline" href="transparencia.html#smartscreen">Detalhe do SmartScreen</a> · <a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4" rel="noopener noreferrer">Tag v0.1.4</a> · <a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/SHA256SUMS.txt" rel="noopener noreferrer">SHA256SUMS.txt</a></p>
+                        <p class="mt-4 text-sm"><a class="text-emerald-700 font-medium hover:underline" href="transparencia.html#smartscreen">Detalhe do SmartScreen</a> · <a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4" rel="noopener noreferrer">Tag v0.1.4</a> · <a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/SHA256SUMS.txt" rel="noopener noreferrer">SHA256SUMS.txt</a></p>
                     </div>
                     <div class="grid sm:grid-cols-3 gap-3">
-                        <div class="rounded-lg border border-amber-200 bg-amber-50 p-3"><strong class="block text-sm text-gray-900">Mais informações</strong><span class="text-xs text-gray-600">No aviso do SmartScreen.</span></div>
-                        <div class="rounded-lg border border-amber-200 bg-amber-50 p-3"><strong class="block text-sm text-gray-900">Executar assim mesmo</strong><span class="text-xs text-gray-600">Abre o instalador oficial.</span></div>
-                        <div class="rounded-lg border border-amber-200 bg-amber-50 p-3"><strong class="block text-sm text-gray-900">Seguir o assistente</strong><span class="text-xs text-gray-600">Depois, <a class="underline" href="primeiros-passos.html">primeiros passos</a>.</span></div>
+                        <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-3"><strong class="block text-sm text-gray-900">Mais informações</strong><span class="text-xs text-gray-600">No aviso do SmartScreen.</span></div>
+                        <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-3"><strong class="block text-sm text-gray-900">Executar assim mesmo</strong><span class="text-xs text-gray-600">Abre o instalador oficial.</span></div>
+                        <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-3"><strong class="block text-sm text-gray-900">Seguir o assistente</strong><span class="text-xs text-gray-600">Depois, <a class="underline" href="primeiros-passos.html">primeiros passos</a>.</span></div>
                     </div>
                 </div>
             </section>
 
             <section class="card p-6 md:p-8" aria-label="Relação com as outras linhas do PDV">
                 <h2 class="text-2xl font-bold text-gray-900 mb-3">Antes de baixar: este piloto não substitui as outras linhas</h2>
-                <p class="text-sm text-gray-800 rounded-lg border border-amber-200 bg-amber-50 p-4 mb-4">O CaraCore PDV Rust é um piloto separado; não é a v4 do CaraCore PDV.</p>
+                <p class="text-sm text-gray-800 rounded-lg border border-emerald-200 bg-emerald-50 p-4 mb-4">O CaraCore PDV Rust é um piloto separado; não é a v4 do CaraCore PDV.</p>
                 <div class="grid md:grid-cols-2 gap-4">
-                    <div class="rounded-xl border border-amber-200 bg-amber-50 p-5">
+                    <div class="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
                         <p class="font-semibold text-gray-900 mb-1">Precisa de produção hoje? Use o CaraCore PDV (Java) 3.2.12 Free</p>
                         <p class="text-sm text-gray-700 mb-3">É a versão anterior do PDV Java, ainda a indicada para operar, com limites próprios publicados na loja do PDV.</p>
-                        <a href="https://pdv.caracore.com.br/" rel="noopener" class="inline-flex items-center gap-2 text-amber-800 font-semibold hover:underline"><i class="fas fa-store" aria-hidden="true"></i> pdv.caracore.com.br</a>
+                        <a href="https://pdv.caracore.com.br/" rel="noopener" class="inline-flex items-center gap-2 text-emerald-800 font-semibold hover:underline"><i class="fas fa-store" aria-hidden="true"></i> pdv.caracore.com.br</a>
                     </div>
                     <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
                         <p class="font-semibold text-gray-900 mb-1">A v4 está em pré-lançamento</p>
-                        <p class="text-sm text-gray-700 mb-3">A v4.0.0-rc6 é a prévia pública da evolução da linha Java, publicada pela Cara Core. Não é o mesmo corte deste piloto.</p>
-                        <a href="https://pdv.caracore.com.br/" rel="noopener" class="inline-flex items-center gap-2 text-amber-800 font-semibold hover:underline"><i class="fas fa-code-branch" aria-hidden="true"></i> Ver a linha Java</a>
+                        <p class="text-sm text-gray-700 mb-3">A v4.1.1 é a prévia pública da evolução da linha Java, publicada pela Cara Core em 22/12/2026. Não é o mesmo corte deste piloto.</p>
+                        <a href="https://pdv.caracore.com.br/" rel="noopener" class="inline-flex items-center gap-2 text-emerald-800 font-semibold hover:underline"><i class="fas fa-code-branch" aria-hidden="true"></i> Ver a linha Java</a>
                     </div>
                 </div>
             </section>
@@ -154,11 +161,11 @@
                 <p class="text-gray-600 mb-4">Depois de instalar, o fluxo do balcão — no espírito de testar no próprio PC.</p>
                 <ol class="list-decimal pl-5 space-y-2 text-gray-700">
                     <li><strong>Assistente <code>/setup</code></strong> — na primeira abertura, conclua a preparação do banco (SQLite local).</li>
-                    <li><strong>Login</strong> — use a credencial inicial do manual e troque a senha no primeiro acesso. Os perfis e o que cada um pode fazer: <a class="text-amber-700 font-medium hover:underline" href="primeiros-passos.html#perfis">primeiros passos</a>.</li>
+                    <li><strong>Login</strong> — use a credencial inicial do manual e troque a senha no primeiro acesso. Os perfis e o que cada um pode fazer: <a class="text-emerald-700 font-medium hover:underline" href="primeiros-passos.html#perfis">primeiros passos</a>.</li>
                     <li><strong>Abrir o turno</strong> — o caixa só vende com o turno aberto.</li>
                     <li><strong>Vender</strong> — registre a primeira venda. PIX do piloto: QR na tela + confirmação do operador (não é gateway automático). Fiscal deste corte: simulado / treino.</li>
                 </ol>
-                <p class="mt-4 text-gray-700">Teto: <strong>100 vendas na vida deste banco</strong> (não por mês). Guia completo: <a class="text-amber-700 font-medium hover:underline" href="primeiros-passos.html">primeiros passos</a>.</p>
+                <p class="mt-4 text-gray-700">Teto: <strong>100 vendas na vida deste banco</strong> (não por mês). Guia completo: <a class="text-emerald-700 font-medium hover:underline" href="primeiros-passos.html">primeiros passos</a>.</p>
             </section>
 
             <section class="card p-6 md:p-8">
@@ -166,7 +173,7 @@
                 <ol class="list-decimal pl-5 space-y-2 text-gray-700">
                     <li><strong>Baixar</strong> — escolha NSIS, MSI ou ZIP nos cards acima.</li>
                     <li><strong>Verificar</strong> — conferir o SHA-256 (PowerShell: <code>Get-FileHash .\arquivo -Algorithm SHA256</code>).</li>
-                    <li><strong>Instalar</strong> — <a class="text-amber-700 font-medium hover:underline" href="primeiros-passos.html">guia com login e pasta de dados</a>.</li>
+                    <li><strong>Instalar</strong> — <a class="text-emerald-700 font-medium hover:underline" href="primeiros-passos.html">guia com login e pasta de dados</a>.</li>
                     <li><strong>Primeira venda</strong> — <code>/setup</code> → credencial inicial do manual → abrir turno → vender.</li>
                 </ol>
             </section>
@@ -174,13 +181,13 @@
             <section class="card p-6 md:p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">Depois do teto do piloto</h2>
                 <p class="text-gray-600 mb-4">Sem o limite de 100 vendas na vida deste banco, a edição completa segue <strong>em avaliação, sob proposta</strong> — sem prazo anunciado nesta loja.</p>
-                <a href="mercado.html#precos" class="inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-6 py-3 rounded-lg font-semibold hover:bg-amber-50 transition">Ver planos</a>
+                <a href="mercado.html#precos" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Ver planos</a>
                 <p class="mt-4 rounded-lg border border-sky-200 bg-sky-50 p-4 text-sm text-gray-700">Os dados deste piloto ficam em <code>%APPDATA%\caracore-pdv\</code>.</p>
             </section>
 
             <section class="card p-6 md:p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">Conferência SHA-256 (TI)</h2>
-                <p class="text-gray-600 mb-4">Nomes reais dos arquivos (ponto em <code>CaraCore.PDV_…</code>). Lista oficial: <a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases" rel="noopener noreferrer">caracore-rust-pdv-releases/releases</a>.</p>
+                <p class="text-gray-600 mb-4">Nomes reais dos arquivos (ponto em <code>CaraCore.PDV_…</code>). Lista oficial: <a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases" rel="noopener noreferrer">caracore-rust-pdv-releases/releases</a>.</p>
                 <div class="overflow-x-auto">
                     <table class="w-full text-sm">
                         <thead>
@@ -191,19 +198,19 @@
                                 <td><code class="break-all">CaraCore.PDV_0.1.4_x64-setup.exe</code></td>
                                 <td>Lojista — NSIS</td>
                                 <td class="break-all text-xs">802ac637c4a9a40ceead3acc05328fd1f01c296a010342b5e389d1977896fef1</td>
-                                <td><a class="text-amber-700 font-semibold hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64-setup.exe" rel="noopener noreferrer">Baixar</a></td>
+                                <td><a class="text-emerald-700 font-semibold hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64-setup.exe" rel="noopener noreferrer">Baixar</a></td>
                             </tr>
                             <tr>
                                 <td><code class="break-all">CaraCore.PDV_0.1.4_x64_pt-BR.msi</code></td>
                                 <td>TI — MSI pt-BR</td>
                                 <td class="break-all text-xs">3ca603f0739f5870335a83144dda17fedf43282137bef8b81849248e62a97d1c</td>
-                                <td><a class="text-amber-700 font-semibold hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64_pt-BR.msi" rel="noopener noreferrer">Baixar</a></td>
+                                <td><a class="text-emerald-700 font-semibold hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64_pt-BR.msi" rel="noopener noreferrer">Baixar</a></td>
                             </tr>
                             <tr>
                                 <td><code class="break-all">CaraCore-PDV-v0.1.4-windows.zip</code></td>
                                 <td>Portátil</td>
                                 <td class="break-all text-xs">7d9cf69879eef8e12fd4972fcc3aaa5dc494df8630fa8554797bf47a98233a37</td>
-                                <td><a class="text-amber-700 font-semibold hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore-PDV-v0.1.4-windows.zip" rel="noopener noreferrer">Baixar</a></td>
+                                <td><a class="text-emerald-700 font-semibold hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore-PDV-v0.1.4-windows.zip" rel="noopener noreferrer">Baixar</a></td>
                             </tr>
                         </tbody>
                     </table>
@@ -214,21 +221,21 @@
                 <div class="rounded-lg border border-sky-200 bg-sky-50 p-4 text-sm text-gray-700">
                     <strong>Fonte oficial desta tag</strong>
                     Binários Rust somente em
-                    <a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases" rel="noopener noreferrer">github.com/chmulato/caracore-rust-pdv-releases/releases</a>
-                    (tag <a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4" rel="noopener noreferrer">v0.1.4</a>).
+                    <a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases" rel="noopener noreferrer">github.com/chmulato/caracore-rust-pdv-releases/releases</a>
+                    (tag <a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/tag/v0.1.4" rel="noopener noreferrer">v0.1.4</a>).
                     Use só este repositório e a tag <strong>v0.1.4</strong> — não busque o piloto em outro canal de release.
                 </div>
                 <p class="mt-4 text-gray-700">Piloto Rust Windows · <strong>v0.1.4</strong> · versão discreta, turno coerente com o SQLite, tabela de gestão e auditoria sem cards ocos.</p>
                 <p class="mt-1 text-sm text-gray-600">Plataformas nesta tag: Windows x64. Linux e macOS não publicados.</p>
                 <p class="mt-1 text-sm text-gray-600">Confirme a integridade do arquivo antes de executar.</p>
-                <p class="mt-1 text-sm">Arquivos de conferência: <a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/SHA256SUMS.txt" rel="noopener noreferrer">SHA256SUMS.txt</a> · <a class="text-amber-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/RELEASE_MANIFEST.json" rel="noopener noreferrer">RELEASE_MANIFEST.json</a></p>
+                <p class="mt-1 text-sm">Arquivos de conferência: <a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/SHA256SUMS.txt" rel="noopener noreferrer">SHA256SUMS.txt</a> · <a class="text-emerald-700 font-medium hover:underline" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/RELEASE_MANIFEST.json" rel="noopener noreferrer">RELEASE_MANIFEST.json</a></p>
             </section>
 
             <section class="card p-6 md:p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-3">Requisitos</h2>
                 <ul class="list-disc pl-5 space-y-1 text-gray-700">
-                    <li>Windows 10 ou 11, 64 bits; WebView2 (geralmente já instalado — <a class="text-amber-700 font-medium hover:underline" href="https://go.microsoft.com/fwlink/p/?LinkId=2124703" rel="noopener noreferrer">Microsoft</a>).</li>
-                    <li>SmartScreen na fase piloto: <a class="text-amber-700 font-medium hover:underline" href="transparencia.html#smartscreen">Transparência</a>.</li>
+                    <li>Windows 10 ou 11, 64 bits; WebView2 (geralmente já instalado — <a class="text-emerald-700 font-medium hover:underline" href="https://go.microsoft.com/fwlink/p/?LinkId=2124703" rel="noopener noreferrer">Microsoft</a>).</li>
+                    <li>SmartScreen na fase piloto: <a class="text-emerald-700 font-medium hover:underline" href="transparencia.html#smartscreen">Transparência</a>.</li>
                 </ul>
             </section>
         </div>

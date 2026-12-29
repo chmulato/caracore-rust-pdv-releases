@@ -1,25 +1,27 @@
 /* CaraCore PDV Rust (piloto) — tema da loja sobre portal-style.css.
    Mesma base das lojas PDV, Hub e CSO: o layout vem de portal-style.css e
    aqui vivem só as cores desta linha. Azul-marinho do PDV (#0b1f3a) no herói
-   e âmbar (#d97706) no lugar do verde, marcando a fase piloto. */
+   e a paleta verde da loja oficial (#059669 / #10b981 / #0f766e) nos destaques.
+   A fase piloto saiu da cor: quem sinaliza o piloto é o selo
+   .selo selo-piloto, que vem pronto no portal-style.css. */
 
 :root {
   --brand-a: #0b1f3a;
   --brand-b: #111827;
-  --brand-c: #1e3a5f;
+  --brand-c: #0f766e;
 
-  /* O portal usa --green/--green2 nos CTAs e destaques; nesta loja o papel
-     do verde é do âmbar do piloto. */
-  --green: #d97706;
-  --green2: #f59e0b;
+  /* O portal usa --green/--green2 nos CTAs e destaques: aqui eles vem da paleta
+     verde da loja oficial. O gradiente do CTA escurece no extremo claro. */
+  --green: #059669;
+  --green2: #10b981;
 
-  --grad-a: #d97706;
-  --grad-b: #f59e0b;
+  --grad-a: #059669;
+  --grad-b: #0f766e;
 
-  --pilot: #d97706;
-  --pilot-dark: #92400e;
-  --pilot-soft: #fffbeb;
-  --pilot-line: #fcd34d;
+  /* Tinta do piloto = os três valores do .selo-piloto do portal oficial. */
+  --pilot-dark: #9a3412;
+  --pilot-soft: #fff7ed;
+  --pilot-line: #fdba74;
 
   /* Usados pelo tour de telas (demo-tour). */
   --ink: #1a2a3a;
@@ -31,29 +33,12 @@
 }
 
 .rust-bg { background: linear-gradient(135deg, var(--brand-a) 0%, #14304f 60%, var(--brand-c) 100%); }
-.rust-accent { color: var(--pilot); }
+.rust-accent { color: var(--green); }
 
 /* Sombra do herói na cor da marca, no lugar do cinza padrão do portal. */
 .portal-hero.rust-hero { box-shadow: 0 24px 60px rgba(11, 31, 58, 0.28); }
 
-/* Selo de piloto — âmbar, no cabeçalho e no herói. */
-.pilot-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  background: var(--pilot-soft);
-  color: var(--pilot-dark);
-  border: 1px solid var(--pilot-line);
-  padding: 0.15rem 0.55rem;
-  border-radius: 9999px;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 1.4;
-  white-space: nowrap;
-}
-
-/* Faixa fixa de aviso, logo abaixo do cabeçalho. */
+/* Faixa fixa de aviso, logo abaixo do cabeçalho — leva as tintas do .selo-piloto. */
 .pilot-strip {
   background: var(--pilot-soft);
   border-bottom: 1px solid var(--pilot-line);
@@ -68,17 +53,12 @@
 
 /* CTA do cabeçalho — estrutura e classes iguais nas lojas (PDV, Hub, CSO). */
 .cta-link { color: #374151; }
-.cta-link:hover { color: var(--pilot); }
-.cta-btn { background: linear-gradient(135deg, var(--pilot) 0%, var(--green2) 100%); }
+.cta-link:hover { color: var(--green); }
+/* O extremo claro oficial (--green2, #10b981) daria 2,54:1 com o rótulo branco, então
+   o CTA fecha em --brand-c (#0f766e): os dois lados ficam acima de 3:1 com branco. */
+.cta-btn { background: linear-gradient(135deg, var(--green) 0%, var(--brand-c) 100%); }
 
-/* Selo do portal no tom do piloto. */
-.selo-badge {
-  background: var(--pilot-soft);
-  color: var(--pilot-dark);
-  border: 1px solid var(--pilot-line);
-}
-
-.focus-ring:focus { outline: none; box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.35); }
+.focus-ring:focus { outline: none; box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.35); }
 
 /* Tour de telas da demonstração. */
 .portal-shot {
@@ -122,8 +102,8 @@
 }
 .demo-tour__step--active,
 .demo-tour__step[aria-selected="true"] {
-  border-color: var(--pilot);
-  background: var(--pilot-soft);
+  border-color: var(--green);
+  background: #ecfdf5;
 }
 .demo-tour__num {
   display: inline-flex;

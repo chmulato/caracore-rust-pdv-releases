@@ -1,0 +1,19 @@
+{
+  "name": "CaraCore PDV Rust (piloto) — Loja",
+  "short_name": "PDV Rust",
+  "description": "Vitrine, download e transparência do piloto Rust do CaraCore PDV. O caixa roda no computador da loja; este atalho abre a loja pública.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1f3a",
+  "theme_color": "#059669",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/pwa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

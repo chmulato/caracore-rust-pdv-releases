@@ -12,6 +12,11 @@
     <meta property="og:url" content="https://pdv-rust.caracore.com.br/produto.html">
     <meta property="og:locale" content="pt_BR">
     <link rel="canonical" href="https://pdv-rust.caracore.com.br/produto.html">
+    <meta property="og:image" content="https://pdv-rust.caracore.com.br/assets/img/screenshot-caixa.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="800">
+    <meta property="og:site_name" content="CaraCore PDV Rust">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#0b1f3a">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
@@ -19,13 +24,15 @@
     <link rel="stylesheet" href="assets/css/pdv-rust-theme.css">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
-    <link rel="stylesheet" href="assets/css/tailwind.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/pwa/icon.svg">
+    <link rel="stylesheet" href="assets/vendor/tailwind.css">
 </head>
 <body class="smooth-scroll bg-gray-50">
     <nav class="breadcrumb container mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-sm text-gray-600" aria-label="Navegação institucional">
-        <a href="https://www.caracore.com.br/" class="hover:text-amber-700">Cara Core Informática</a>
+        <a href="https://www.caracore.com.br/" class="hover:text-emerald-700">Cara Core Informática</a>
         <span> · </span>
-        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-amber-700" rel="noopener">Portfólio</a>
+        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-emerald-700" rel="noopener">Portfólio</a>
         <span> · </span>
         <span class="text-gray-900">CaraCore PDV Rust (piloto)</span>
     </nav>
@@ -38,7 +45,7 @@
                     <div class="min-w-0">
                         <p class="text-base sm:text-xl font-bold text-gray-900 leading-tight xl:whitespace-nowrap">CaraCore PDV Rust (piloto)</p>
                         <div class="flex flex-wrap items-center gap-2 mt-1">
-                            <span class="pilot-badge">PILOTO v0.1.4</span>
+                            <span class="selo selo-piloto">PILOTO v0.1.4</span>
                             <span class="text-xs text-gray-600">Caixa offline no Windows · piloto</span>
                         </div>
                     </div>
@@ -46,14 +53,14 @@
                 <button id="mobile-menu-button" class="xl:hidden text-gray-700 p-2 shrink-0" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
             </div>
             <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 shadow-lg p-4 flex-col gap-3 xl:static xl:flex xl:bg-transparent xl:border-0 xl:shadow-none xl:p-0 xl:pb-3 xl:flex-row xl:flex-wrap xl:items-center xl:justify-center xl:gap-x-5 xl:gap-y-2">
-                <a href="index.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Início</a>
-                <a href="produto.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Produto</a>
-                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Demonstração</a>
-                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Local e rede</a>
-                <a href="mercado.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Para sua loja</a>
-                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Tecnologia</a>
-                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Transparência</a>
-                <a href="download.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Formatos</a>
+                <a href="index.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Início</a>
+                <a href="produto.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Produto</a>
+                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Demonstração</a>
+                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Local e rede</a>
+                <a href="mercado.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Para sua loja</a>
+                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Tecnologia</a>
+                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Transparência</a>
+                <a href="download.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Formatos</a>
                 <a href="mailto:suporte@caracore.com.br?subject=Feedback%20piloto%20PDV%20Rust" class="cta-link text-sm font-medium transition">Quero participar / dar feedback</a>
                 <a href="download.html" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Baixar piloto</a>
             </div>
@@ -68,12 +75,12 @@
     <section class="portal-hero rust-hero rust-bg text-white py-12 md:py-16">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center">
-                <div class="flex justify-center mb-4"><span class="pilot-badge">PILOTO v0.1.4</span></div>
-                <p class="text-sm uppercase tracking-wide text-amber-100 mb-3">Produto · avaliação</p>
+                <div class="flex justify-center mb-4"><span class="selo selo-piloto">PILOTO v0.1.4</span></div>
+                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Produto · avaliação</p>
                 <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">Tudo que a loja precisa no caixa</h1>
-                <p class="text-lg md:text-xl text-amber-50 mb-8">Vendas, caixa, estoque e gestão no <strong>seu PC</strong> ou em <strong>vários caixas na rede</strong>.</p>
+                <p class="text-lg md:text-xl text-green-50 mb-8">Vendas, caixa, estoque e gestão no <strong>seu PC</strong> ou em <strong>vários caixas na rede</strong>.</p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                    <a href="download.html" class="inline-flex items-center justify-center bg-white text-amber-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition shadow-lg">Baixar piloto</a>
+                    <a href="download.html" class="inline-flex items-center justify-center bg-white text-emerald-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-emerald-50 transition shadow-lg">Baixar piloto</a>
                     <a href="demonstracao.html" class="inline-flex items-center justify-center border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/10 transition">Ver demonstração</a>
                 </div>
             </div>
@@ -92,7 +99,7 @@
                     <div class="rounded-xl border border-gray-200 bg-gray-50 p-5"><strong class="block text-gray-900 mb-1">Caixa sob controle</strong><p class="text-sm text-gray-600">Backup automático ao fechar turno; alerta de sangria; cancelamento com motivo registrado.</p></div>
                     <div class="rounded-xl border border-gray-200 bg-gray-50 p-5"><strong class="block text-gray-900 mb-1">Equipe protegida</strong><p class="text-sm text-gray-600">Perfis com mensagens claras; senha do supervisor para desconto; bloqueio por inatividade.</p></div>
                     <div class="rounded-xl border border-gray-200 bg-gray-50 p-5"><strong class="block text-gray-900 mb-1">Gestão na palma da mão</strong><p class="text-sm text-gray-600">Dashboard comercial, estados vazios com atalhos e exportação de relatório em PDF.</p></div>
-                    <div class="rounded-xl border border-amber-200 bg-amber-50 p-5"><strong class="block text-gray-900 mb-1">Fiscal do piloto: treino</strong><p class="text-sm text-gray-700">Fila de documentos visível e avisos em português claro. Neste corte o fiscal é simulado; homologação real depende de credenciais e contrato.</p></div>
+                    <div class="rounded-xl border border-emerald-200 bg-emerald-50 p-5"><strong class="block text-gray-900 mb-1">Fiscal do piloto: treino</strong><p class="text-sm text-gray-700">Fila de documentos visível e avisos em português claro. Neste corte o fiscal é simulado; homologação real depende de credenciais e contrato.</p></div>
                 </div>
             </section>
 
@@ -119,7 +126,7 @@
 
             <section class="card p-6 md:p-8">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">PDV na rede</h2>
-                <p class="text-gray-600">Vários caixas, sync de catálogo e badge “Sync loja” — mesmo app, implantação assistida. <a class="text-amber-700 font-medium hover:underline" href="modalidades.html#rede">Local e rede →</a></p>
+                <p class="text-gray-600">Vários caixas, sync de catálogo e badge “Sync loja” — mesmo app, implantação assistida. <a class="text-emerald-700 font-medium hover:underline" href="modalidades.html#rede">Local e rede →</a></p>
             </section>
 
             <section class="card p-6 md:p-8">
@@ -130,13 +137,13 @@
                     <li>Temas claro e escuro, conforme preferência.</li>
                     <li>Atalhos de teclado (F1 ajuda, F2 busca, F9 finalizar) para agilizar o balcão.</li>
                 </ul>
-                <p class="mt-4 text-sm text-gray-600">Detalhes técnicos: <a class="text-amber-700 font-medium hover:underline" href="rust-tauri.html">Tecnologia</a> · <a class="text-amber-700 font-medium hover:underline" href="transparencia.html">Transparência</a></p>
+                <p class="mt-4 text-sm text-gray-600">Detalhes técnicos: <a class="text-emerald-700 font-medium hover:underline" href="rust-tauri.html">Tecnologia</a> · <a class="text-emerald-700 font-medium hover:underline" href="transparencia.html">Transparência</a></p>
             </section>
 
             <section class="card p-6 md:p-8">
                 <div class="flex flex-col sm:flex-row gap-3">
                     <a href="download.html" class="inline-flex items-center justify-center cta-btn text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">Baixar piloto</a>
-                    <a href="demonstracao.html" class="inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-6 py-3 rounded-lg font-semibold hover:bg-amber-50 transition">Ver demonstração</a>
+                    <a href="demonstracao.html" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Ver demonstração</a>
                 </div>
             </section>
         </div>

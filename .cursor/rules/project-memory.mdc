@@ -58,7 +58,7 @@ Conteúdo `docs/`: **apenas HTML** comercial (+ assets). Raiz: `README.md` + `CH
 
 ## Assets e JS
 
-- `assets/css/components.css` — classes comerciais: `cta-sticky`, `mode-card`, `journey-path`, `compare-matrix`, `data-vault-grid`, `ti-accordion`, etc.
+- `assets/css/` — `portal-style.css` (base compartilhada byte a byte com a loja oficial), `pdv-rust-theme.css` (as cores desta linha) e `fonts.css`. `assets/vendor/tailwind.css` é gerado por `npm run build:css`; `assets/js/` traz o JS da vitrine.
 - `assets/js/releases.js` — API GitHub Releases
 - `assets/js/portal.js` — nav, downloads oficiais
 

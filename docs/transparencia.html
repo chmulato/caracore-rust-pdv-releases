@@ -12,6 +12,11 @@
     <meta property="og:url" content="https://pdv-rust.caracore.com.br/transparencia.html">
     <meta property="og:locale" content="pt_BR">
     <link rel="canonical" href="https://pdv-rust.caracore.com.br/transparencia.html">
+    <meta property="og:image" content="https://pdv-rust.caracore.com.br/assets/img/screenshot-caixa.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="800">
+    <meta property="og:site_name" content="CaraCore PDV Rust">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#0b1f3a">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
@@ -19,13 +24,15 @@
     <link rel="stylesheet" href="assets/css/pdv-rust-theme.css">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
-    <link rel="stylesheet" href="assets/css/tailwind.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/pwa/icon.svg">
+    <link rel="stylesheet" href="assets/vendor/tailwind.css">
 </head>
 <body class="smooth-scroll bg-gray-50">
     <nav class="breadcrumb container mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-sm text-gray-600" aria-label="Navegação institucional">
-        <a href="https://www.caracore.com.br/" class="hover:text-amber-700">Cara Core Informática</a>
+        <a href="https://www.caracore.com.br/" class="hover:text-emerald-700">Cara Core Informática</a>
         <span> · </span>
-        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-amber-700" rel="noopener">Portfólio</a>
+        <a href="https://www.caracore.com.br/portfolio.html#caracore-pdv-rust" class="hover:text-emerald-700" rel="noopener">Portfólio</a>
         <span> · </span>
         <span class="text-gray-900">CaraCore PDV Rust (piloto)</span>
     </nav>
@@ -38,7 +45,7 @@
                     <div class="min-w-0">
                         <p class="text-base sm:text-xl font-bold text-gray-900 leading-tight xl:whitespace-nowrap">CaraCore PDV Rust (piloto)</p>
                         <div class="flex flex-wrap items-center gap-2 mt-1">
-                            <span class="pilot-badge">PILOTO v0.1.4</span>
+                            <span class="selo selo-piloto">PILOTO v0.1.4</span>
                             <span class="text-xs text-gray-600">Caixa offline no Windows · piloto</span>
                         </div>
                     </div>
@@ -46,14 +53,14 @@
                 <button id="mobile-menu-button" class="xl:hidden text-gray-700 p-2 shrink-0" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
             </div>
             <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 shadow-lg p-4 flex-col gap-3 xl:static xl:flex xl:bg-transparent xl:border-0 xl:shadow-none xl:p-0 xl:pb-3 xl:flex-row xl:flex-wrap xl:items-center xl:justify-center xl:gap-x-5 xl:gap-y-2">
-                <a href="index.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Início</a>
-                <a href="produto.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Produto</a>
-                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Demonstração</a>
-                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Local e rede</a>
-                <a href="mercado.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Para sua loja</a>
-                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Tecnologia</a>
-                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Transparência</a>
-                <a href="download.html" class="text-sm text-gray-700 hover:text-amber-700 font-medium transition">Formatos</a>
+                <a href="index.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Início</a>
+                <a href="produto.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Produto</a>
+                <a href="demonstracao.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Demonstração</a>
+                <a href="modalidades.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Local e rede</a>
+                <a href="mercado.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Para sua loja</a>
+                <a href="rust-tauri.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Tecnologia</a>
+                <a href="transparencia.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Transparência</a>
+                <a href="download.html" class="text-sm text-gray-700 hover:text-emerald-700 font-medium transition">Formatos</a>
                 <a href="mailto:suporte@caracore.com.br?subject=Feedback%20piloto%20PDV%20Rust" class="cta-link text-sm font-medium transition">Quero participar / dar feedback</a>
                 <a href="download.html" class="cta-btn text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition text-center">Baixar piloto</a>
             </div>
@@ -68,12 +75,12 @@
     <section class="portal-hero rust-hero rust-bg text-white py-12 md:py-16">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center">
-                <div class="flex justify-center mb-4"><span class="pilot-badge">PILOTO v0.1.4</span></div>
-                <p class="text-sm uppercase tracking-wide text-amber-100 mb-3">Transparência</p>
+                <div class="flex justify-center mb-4"><span class="selo selo-piloto">PILOTO v0.1.4</span></div>
+                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Transparência</p>
                 <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">O que o piloto faz e o que não faz</h1>
-                <p class="text-lg md:text-xl text-amber-50 mb-8">Downloads oficiais, integridade dos arquivos, dados locais e limites publicados sem letras miúdas.</p>
+                <p class="text-lg md:text-xl text-green-50 mb-8">Downloads oficiais, integridade dos arquivos, dados locais e limites publicados sem letras miúdas.</p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                    <a href="download.html" class="inline-flex items-center justify-center bg-white text-amber-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition shadow-lg">Baixar piloto</a>
+                    <a href="download.html" class="inline-flex items-center justify-center bg-white text-emerald-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-emerald-50 transition shadow-lg">Baixar piloto</a>
                     <a href="#edicao-gratuita" class="inline-flex items-center justify-center border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/10 transition">Ver limites</a>
                 </div>
             </div>
@@ -85,19 +92,19 @@
             <section class="card p-6 md:p-8" aria-label="Sumário da página">
                 <h2 class="text-2xl font-bold text-gray-900 mb-4">Nesta página</h2>
                 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-sm">
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#visao-rapida"><strong class="block text-gray-900">Visão rápida</strong><span class="text-gray-600">Pontos críticos</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#publicos"><strong class="block text-gray-900">Perfis</strong><span class="text-gray-600">Lojistas, TI e contadores</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#quem-somos"><strong class="block text-gray-900">Quem somos</strong><span class="text-gray-600">Editor, CNPJ e contato</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#status-do-produto"><strong class="block text-gray-900">Status</strong><span class="text-gray-600">Fase piloto v0.1.4</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#downloads"><strong class="block text-gray-900">Downloads</strong><span class="text-gray-600">EXE, MSI e ZIP</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#integridade"><strong class="block text-gray-900">Integridade</strong><span class="text-gray-600">Tutorial SHA-256</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#smartscreen"><strong class="block text-gray-900">SmartScreen</strong><span class="text-gray-600">Aviso de assinatura</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#privacidade"><strong class="block text-gray-900">Privacidade</strong><span class="text-gray-600">Dados no PC</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#backups"><strong class="block text-gray-900">Backups</strong><span class="text-gray-600">Cópia física</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#edicao-gratuita"><strong class="block text-gray-900">Limites</strong><span class="text-gray-600">100 vendas na vida</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#pix"><strong class="block text-gray-900">PIX</strong><span class="text-gray-600">Fluxo manual</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#fiscal"><strong class="block text-gray-900">Fiscal</strong><span class="text-gray-600">Simulado</span></a>
-                    <a class="rounded-lg border border-gray-200 p-3 hover:border-amber-400" href="#comparacao"><strong class="block text-gray-900">Comparação</strong><span class="text-gray-600">Piloto vs completa</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#visao-rapida"><strong class="block text-gray-900">Visão rápida</strong><span class="text-gray-600">Pontos críticos</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#publicos"><strong class="block text-gray-900">Perfis</strong><span class="text-gray-600">Lojistas, TI e contadores</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#quem-somos"><strong class="block text-gray-900">Quem somos</strong><span class="text-gray-600">Editor, CNPJ e contato</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#status-do-produto"><strong class="block text-gray-900">Status</strong><span class="text-gray-600">Fase piloto v0.1.4</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#downloads"><strong class="block text-gray-900">Downloads</strong><span class="text-gray-600">EXE, MSI e ZIP</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#integridade"><strong class="block text-gray-900">Integridade</strong><span class="text-gray-600">Tutorial SHA-256</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#smartscreen"><strong class="block text-gray-900">SmartScreen</strong><span class="text-gray-600">Aviso de assinatura</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#privacidade"><strong class="block text-gray-900">Privacidade</strong><span class="text-gray-600">Dados no PC</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#backups"><strong class="block text-gray-900">Backups</strong><span class="text-gray-600">Cópia física</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#edicao-gratuita"><strong class="block text-gray-900">Limites</strong><span class="text-gray-600">100 vendas na vida</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#pix"><strong class="block text-gray-900">PIX</strong><span class="text-gray-600">Fluxo manual</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#fiscal"><strong class="block text-gray-900">Fiscal</strong><span class="text-gray-600">Simulado</span></a>
+                    <a class="rounded-lg border border-gray-200 p-3 hover:border-emerald-400" href="#comparacao"><strong class="block text-gray-900">Comparação</strong><span class="text-gray-600">Piloto vs completa</span></a>
                 </div>
             </section>
 
@@ -112,7 +119,7 @@
                 </ul>
                 <div class="flex flex-col sm:flex-row gap-3">
                     <a href="download.html" class="inline-flex items-center justify-center cta-btn text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">Baixar piloto</a>
-                    <a href="mercado.html#planos" class="inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-6 py-3 rounded-lg font-semibold hover:bg-amber-50 transition">Ver planos</a>
+                    <a href="mercado.html#planos" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Ver planos</a>
                 </div>
             </section>
 
@@ -121,7 +128,7 @@
                 <p class="text-gray-600 mb-5">O mesmo produto, explicado para quem opera, para quem instala e para quem acompanha o fiscal.</p>
                 <div class="grid md:grid-cols-3 gap-5">
                     <div class="rounded-xl border border-gray-200 p-5">
-                        <h3 class="font-bold text-gray-900 mb-2"><i class="fas fa-store text-amber-600 mr-2" aria-hidden="true"></i>Para lojistas</h3>
+                        <h3 class="font-bold text-gray-900 mb-2"><i class="fas fa-store text-emerald-600 mr-2" aria-hidden="true"></i>Para lojistas</h3>
                         <ul class="list-disc pl-5 space-y-1 text-sm text-gray-600">
                             <li>Frente de caixa offline: a venda não depende de internet.</li>
                             <li>PIX manual (F9): QR na tela e conferência no comprovante.</li>
@@ -129,7 +136,7 @@
                         </ul>
                     </div>
                     <div class="rounded-xl border border-gray-200 p-5">
-                        <h3 class="font-bold text-gray-900 mb-2"><i class="fas fa-terminal text-amber-600 mr-2" aria-hidden="true"></i>Para equipes de TI</h3>
+                        <h3 class="font-bold text-gray-900 mb-2"><i class="fas fa-terminal text-emerald-600 mr-2" aria-hidden="true"></i>Para equipes de TI</h3>
                         <ul class="list-disc pl-5 space-y-1 text-sm text-gray-600">
                             <li>Pacotes EXE, MSI e ZIP com SHA-256 publicado.</li>
                             <li>Aviso SmartScreen esperado: não há assinatura de código.</li>
@@ -137,7 +144,7 @@
                         </ul>
                     </div>
                     <div class="rounded-xl border border-gray-200 p-5">
-                        <h3 class="font-bold text-gray-900 mb-2"><i class="fas fa-chart-line text-amber-600 mr-2" aria-hidden="true"></i>Para contadores</h3>
+                        <h3 class="font-bold text-gray-900 mb-2"><i class="fas fa-chart-line text-emerald-600 mr-2" aria-hidden="true"></i>Para contadores</h3>
                         <ul class="list-disc pl-5 space-y-1 text-sm text-gray-600">
                             <li>Fiscal simulado (treino): nenhum documento vai à SEFAZ.</li>
                             <li>Dados de cliente protegidos no SQLite local.</li>
@@ -156,8 +163,8 @@
                         <tbody>
                             <tr><td><strong>Editor do software</strong></td><td>Cara Core Informática Ltda.</td></tr>
                             <tr><td><strong>CNPJ</strong></td><td>23.969.028/0001-37</td></tr>
-                            <tr><td><strong>Site institucional</strong></td><td><a class="text-amber-700 font-medium hover:underline" href="https://www.caracore.com.br/" rel="noopener noreferrer">caracore.com.br</a></td></tr>
-                            <tr><td><strong>Suporte técnico e comercial</strong></td><td><a class="text-amber-700 font-medium hover:underline" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></td></tr>
+                            <tr><td><strong>Site institucional</strong></td><td><a class="text-emerald-700 font-medium hover:underline" href="https://www.caracore.com.br/" rel="noopener noreferrer">caracore.com.br</a></td></tr>
+                            <tr><td><strong>Suporte técnico e comercial</strong></td><td><a class="text-emerald-700 font-medium hover:underline" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -169,12 +176,12 @@
                     <strong>Fase piloto Windows (v0.1.4)</strong>
                     Esta é uma linha nova do Cara Core PDV em avaliação. O corte v0.1.4 validou instalação e operação local. Não há data publicada para o fim do piloto nem para uma versão de produção.
                 </div>
-                <p class="text-gray-700">Esta loja publica exclusivamente o piloto Windows <strong>v0.1.4</strong>. Para produção hoje, use o <a class="text-amber-700 font-medium hover:underline" href="https://pdv.caracore.com.br/" rel="noopener">CaraCore PDV (Java) 3.2.12 Free</a>.</p>
+                <p class="text-gray-700">Esta loja publica exclusivamente o piloto Windows <strong>v0.1.4</strong>. Para produção hoje, use o <a class="text-emerald-700 font-medium hover:underline" href="https://pdv.caracore.com.br/" rel="noopener">CaraCore PDV (Java) 3.2.12 Free</a>.</p>
             </section>
 
             <section class="card p-6 md:p-8" id="downloads">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">Downloads oficiais</h2>
-                <p class="text-gray-600 mb-5">Fonte canônica de arquivos, SHA-256 e tag: <a class="text-amber-700 font-medium hover:underline" href="download.html">página de download</a>. Os atalhos abaixo apontam para a tag <strong>v0.1.4</strong>.</p>
+                <p class="text-gray-600 mb-5">Fonte canônica de arquivos, SHA-256 e tag: <a class="text-emerald-700 font-medium hover:underline" href="download.html">página de download</a>. Os atalhos abaixo apontam para a tag <strong>v0.1.4</strong>.</p>
                 <div class="grid md:grid-cols-3 gap-5">
                     <div class="rounded-xl border border-gray-200 p-5 flex flex-col">
                         <h3 class="font-bold text-gray-900 mb-1">Instalador EXE (NSIS)</h3>
@@ -184,12 +191,12 @@
                     <div class="rounded-xl border border-gray-200 p-5 flex flex-col">
                         <h3 class="font-bold text-gray-900 mb-1">Pacote MSI pt-BR</h3>
                         <p class="text-sm text-gray-600 mb-4">Para TI e deploy padronizado em rede corporativa.</p>
-                        <a class="mt-auto inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-amber-50 transition" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64_pt-BR.msi" rel="noopener noreferrer">Baixar MSI v0.1.4</a>
+                        <a class="mt-auto inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-emerald-50 transition" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore.PDV_0.1.4_x64_pt-BR.msi" rel="noopener noreferrer">Baixar MSI v0.1.4</a>
                     </div>
                     <div class="rounded-xl border border-gray-200 p-5 flex flex-col">
                         <h3 class="font-bold text-gray-900 mb-1">Portátil ZIP</h3>
                         <p class="text-sm text-gray-600 mb-4">Sem instalação: extraia em uma pasta fixa e execute.</p>
-                        <a class="mt-auto inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-amber-50 transition" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore-PDV-v0.1.4-windows.zip" rel="noopener noreferrer">Baixar ZIP v0.1.4</a>
+                        <a class="mt-auto inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-emerald-50 transition" href="https://github.com/chmulato/caracore-rust-pdv-releases/releases/download/v0.1.4/CaraCore-PDV-v0.1.4-windows.zip" rel="noopener noreferrer">Baixar ZIP v0.1.4</a>
                     </div>
                 </div>
                 <p class="mt-5 text-sm text-gray-600"><strong>Nota de segurança:</strong> desconfie de links de terceiros, pastas compartilhadas ou nuvens não oficiais.</p>
@@ -213,15 +220,15 @@
                     <li>Confirme se o resultado é igual ao SHA-256 publicado.</li>
                 </ol>
                 <div class="rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-gray-700">
-                    <strong>Se o hash não coincidir:</strong> não execute o programa. Avise <a class="text-amber-700 font-medium hover:underline" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a>.
+                    <strong>Se o hash não coincidir:</strong> não execute o programa. Avise <a class="text-emerald-700 font-medium hover:underline" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a>.
                 </div>
             </section>
 
             <section class="card p-6 md:p-8" id="smartscreen">
                 <h2 class="text-2xl font-bold text-gray-900 mb-3">Avisos de segurança (SmartScreen)</h2>
-                <div class="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-gray-700 mb-4">
+                <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm text-gray-700 mb-4">
                     <strong>Por que o aviso aparece?</strong>
-                    O piloto ainda <strong>não tem certificado de assinatura de código</strong>. O Windows mostra “O Windows protegeu o seu computador”. É esperado. Se o SHA-256 da <a class="text-amber-700 font-medium hover:underline" href="download.html">página de download</a> bater, o arquivo é o oficial.
+                    O piloto ainda <strong>não tem certificado de assinatura de código</strong>. O Windows mostra “O Windows protegeu o seu computador”. É esperado. Se o SHA-256 da <a class="text-emerald-700 font-medium hover:underline" href="download.html">página de download</a> bater, o arquivo é o oficial.
                 </div>
                 <div class="grid md:grid-cols-3 gap-4">
                     <div class="rounded-xl border border-gray-200 p-4"><strong class="block text-gray-900 mb-1">Mais informações</strong><span class="text-sm text-gray-600">No aviso do SmartScreen.</span></div>
@@ -281,10 +288,10 @@
             <section class="card p-6 md:p-8" id="edicao-gratuita">
                 <h2 class="text-2xl font-bold text-gray-900 mb-2">Piloto Rust (limites)</h2>
                 <p class="text-gray-600 mb-5">O piloto Windows permite testar o fluxo do balcão sem pagar assinatura.</p>
-                <div class="rounded-lg border border-amber-200 bg-amber-50 p-4 mb-5">
+                <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-4 mb-5">
                     <strong class="text-gray-900">Teto: 100 vendas na vida deste banco</strong>
-                    <div class="mt-2 h-2 rounded-full bg-amber-100"><div class="h-2 rounded-full bg-amber-500" style="width:100%"></div></div>
-                    <div class="mt-1 flex justify-between text-xs text-amber-800"><span>0</span><span>101ª venda pede licença</span></div>
+                    <div class="mt-2 h-2 rounded-full bg-emerald-50"><div class="h-2 rounded-full bg-emerald-700" style="width:100%"></div></div>
+                    <div class="mt-1 flex justify-between text-xs text-emerald-800"><span>0</span><span>101ª venda pede licença</span></div>
                     <p class="mt-2 text-sm text-gray-700">O teto é de 100 vendas neste banco, não por mês. O app avisa no caixa quantas restam. O número mora no PC da loja — não há contador remoto nesta página.</p>
                 </div>
                 <p class="text-gray-700 mb-2"><strong>O que está incluído no piloto:</strong></p>
@@ -294,12 +301,12 @@
                     <li>PIX com QR na tela e confirmação manual.</li>
                     <li>Ambiente fiscal simulado (LOCAL_MOCK) para treino.</li>
                 </ul>
-                <p class="text-gray-700">A edição completa está <strong>em avaliação, sob proposta</strong>. Não há prazo nem escopo comercial publicado. Fale com <a class="text-amber-700 font-medium hover:underline" href="mailto:suporte@caracore.com.br?subject=Proposta%20PDV%20Rust">suporte@caracore.com.br</a>.</p>
+                <p class="text-gray-700">A edição completa está <strong>em avaliação, sob proposta</strong>. Não há prazo nem escopo comercial publicado. Fale com <a class="text-emerald-700 font-medium hover:underline" href="mailto:suporte@caracore.com.br?subject=Proposta%20PDV%20Rust">suporte@caracore.com.br</a>.</p>
             </section>
 
             <section class="card p-6 md:p-8" id="pix">
                 <h2 class="text-2xl font-bold text-gray-900 mb-3">PIX no checkout</h2>
-                <div class="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-gray-700 mb-5">
+                <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm text-gray-700 mb-5">
                     <strong>PIX manual (sem webhook bancário)</strong>
                     No piloto, o PIX é <strong>totalmente manual</strong>. O app gera o QR na tela, mas não recebe confirmação automática do banco. A conferência é do operador.
                 </div>
@@ -314,7 +321,7 @@
             <section class="card p-6 md:p-8" id="fiscal">
                 <div id="escopo-fiscal"></div>
                 <h2 class="text-2xl font-bold text-gray-900 mb-3">Escopo fiscal e faturamento</h2>
-                <div class="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-gray-700 mb-5">
+                <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm text-gray-700 mb-5">
                     <strong>Fiscal do piloto: simulado (LOCAL_MOCK)</strong>
                     A fila fiscal e a impressão rodam em modo simulado. Nenhum dado é enviado à SEFAZ. Serve para treinar operadores sem gerar obrigações tributárias reais.
                 </div>
@@ -350,7 +357,7 @@
                 </div>
                 <div class="flex flex-col sm:flex-row gap-3">
                     <a href="mercado.html#planos" class="inline-flex items-center justify-center cta-btn text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">Ver planos</a>
-                    <a href="mailto:suporte@caracore.com.br?subject=Feedback%20piloto%20PDV%20Rust" class="inline-flex items-center justify-center border-2 border-amber-600 text-amber-700 px-6 py-3 rounded-lg font-semibold hover:bg-amber-50 transition">Quero participar / dar feedback</a>
+                    <a href="mailto:suporte@caracore.com.br?subject=Feedback%20piloto%20PDV%20Rust" class="inline-flex items-center justify-center border-2 border-emerald-500 text-emerald-700 px-6 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition">Quero participar / dar feedback</a>
                 </div>
             </section>
         </div>

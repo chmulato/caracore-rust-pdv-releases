@@ -18,7 +18,7 @@
     <meta property="og:image:height" content="800">
     <meta property="og:site_name" content="CaraCore PDV Rust">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#0b1f3a">
+    <meta name="theme-color" content="#059669">
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
     <link rel="stylesheet" href="assets/css/portal-style.css">
@@ -77,12 +77,12 @@
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto text-center">
                 <div class="flex justify-center mb-4"><span class="selo selo-piloto">PILOTO v0.1.4</span></div>
-                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Windows x64 · caixa offline · avaliação</p>
+                <p class="text-sm uppercase tracking-wide text-green-100 mb-3">Windows x64 · caixa offline · rota para a v5</p>
                 <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">
                     Venda no balcão sem depender de nuvem.
                 </h1>
                 <p class="text-lg md:text-xl text-green-50 mb-8">
-                    O caixa roda no PC da loja, offline, em um programa nativo do Windows. Este é um piloto de avaliação: os limites estão escritos abaixo, sem letra miúda.
+                    O caixa roda no PC da loja, offline, em um programa nativo do Windows. Este piloto é o caminho oficial para o CaraCore PDV v5, com meta de lançamento em 06/04/2028. Os limites estão escritos abaixo, sem letra miúda.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-3 justify-center">
                     <a href="download.html" class="inline-flex items-center justify-center bg-white text-emerald-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-emerald-50 transition shadow-lg">
@@ -103,6 +103,7 @@
         <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl space-y-6">
             <nav class="flex flex-wrap gap-2 justify-center" aria-label="Atalhos desta página">
                 <a href="#no-balcao" class="selo-badge text-sm">No balcão</a>
+                <a href="#rota-v5" class="selo-badge text-sm">Rota v5</a>
                 <a href="#planos" class="selo-badge text-sm">Planos</a>
             </nav>
 
@@ -126,19 +127,42 @@
                 <p class="mt-6 text-sm text-gray-600">Comece em um PC; evolua para a rede sem trocar de produto. <a class="text-emerald-700 font-medium hover:underline" href="demonstracao.html">Ver telas</a> · <a class="text-emerald-700 font-medium hover:underline" href="produto.html">Funções</a> · <a class="text-emerald-700 font-medium hover:underline" href="modalidades.html">Local e rede</a></p>
             </section>
 
+            <section class="card p-6 md:p-8" id="rota-v5">
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">Rota oficial: CaraCore PDV v5 em Rust</h2>
+                <p class="text-gray-600 mb-4">Esta casa é o piloto do caminho oficial para o <strong>CaraCore PDV v5</strong> (Rust). Meta de engenharia: lançamento em <strong>06/04/2028</strong>, com congelamento técnico em <strong>04/04/2028</strong>. É meta de projeto, não entrega contratada — o corte publicado segue o v0.1.4, em avaliação.</p>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
+                        <p class="font-semibold text-gray-900 mb-1">Migração da base do v4</p>
+                        <p class="text-sm text-gray-700 mb-3">A v5 nasce como continuidade da base SQLite offline-first do PDV v4: produtos, estoque, clientes, vendas, caixa, configurações, CBS/IBS, PIX/EMV e fechamento Z. O histórico do lojista atravessa o corte.</p>
+                        <p class="text-sm text-gray-700">Hoje: meta para o corte de 06/04/2028. A migração assistida ainda não está pronta nem disponível para produção.</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <p class="font-semibold text-gray-900 mb-1">Alta performance no balcão</p>
+                        <p class="text-sm text-gray-700 mb-3">Núcleo nativo em Rust no PC da loja: a venda não espera servidor nem internet para ser registrada.</p>
+                        <p class="text-sm text-gray-700">O que o piloto v0.1.4 valida é abertura de turno e venda offline, não o número de vendas por segundo.</p>
+                    </div>
+                    <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
+                        <p class="font-semibold text-gray-900 mb-1">Menos RAM e inicialização rápida</p>
+                        <p class="text-sm text-gray-700 mb-3">Shell enxuto e banco local: fluidez em PC modesto, sem runtime pesado ocupando memória na loja.</p>
+                        <p class="text-sm text-gray-700">Comparação com a stack desktop tradicional em <a class="text-emerald-700 font-medium hover:underline" href="rust-tauri.html#hardware">tecnologia</a>.</p>
+                    </div>
+                </div>
+                <p class="mt-6 text-sm text-gray-600">Produção hoje: <a class="text-emerald-700 font-medium hover:underline" href="https://pdv.caracore.com.br/" rel="noopener">CaraCore PDV (Java) v4.1.1</a>. Limites desta fase: <a class="text-emerald-700 font-medium hover:underline" href="transparencia.html#status-do-produto">transparência</a>.</p>
+            </section>
+
             <section class="card p-6 md:p-8" aria-label="Relação com as outras linhas do PDV">
-                <h2 class="text-2xl font-bold text-gray-900 mb-3">Este piloto não substitui as outras linhas</h2>
-                <p class="text-gray-600 mb-4">O PDV Rust é uma linha paralela, em avaliação. As linhas Java seguem no ar e são a escolha para operação hoje.</p>
-                <p class="text-sm text-gray-800 rounded-lg border border-emerald-200 bg-emerald-50 p-4 mb-4">O CaraCore PDV Rust é um piloto separado; não é a v4 do CaraCore PDV.</p>
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">A rota da v5 não substitui a linha Java hoje</h2>
+                <p class="text-gray-600 mb-4">O PDV Rust é o caminho oficial para a v5, ainda em avaliação. Enquanto a v5 não chega, a linha Java segue no ar e é a escolha para operação hoje.</p>
+                <p class="text-sm text-gray-800 rounded-lg border border-emerald-200 bg-emerald-50 p-4 mb-4">O CaraCore PDV Rust é o piloto do CaraCore PDV v5; não é a v4 do CaraCore PDV, e a migração da base do v4 é meta para 06/04/2028. Detalhes na <a class="text-emerald-700 font-medium hover:underline" href="#rota-v5">Rota v5</a>.</p>
                 <div class="grid md:grid-cols-2 gap-4">
                     <div class="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
-                        <p class="font-semibold text-gray-900 mb-1">Precisa de produção hoje? Use o CaraCore PDV (Java) 3.2.12 Free</p>
-                        <p class="text-sm text-gray-700 mb-3">É a versão anterior do PDV Java, ainda a indicada para operar, com limites próprios publicados na loja do PDV.</p>
+                        <p class="font-semibold text-gray-900 mb-1">Precisa de produção hoje? Use o CaraCore PDV (Java) v4.1.1</p>
+                        <p class="text-sm text-gray-700 mb-3">É a versão oficial recomendada para operar, publicada pela Cara Core em 22/12/2026, com limites próprios na loja do PDV. Não é o corte deste piloto.</p>
                         <a href="https://pdv.caracore.com.br/" rel="noopener" class="inline-flex items-center gap-2 text-emerald-800 font-semibold hover:underline"><i class="fas fa-store" aria-hidden="true"></i> pdv.caracore.com.br</a>
                     </div>
                     <div class="rounded-xl border border-gray-200 bg-gray-50 p-5">
-                        <p class="font-semibold text-gray-900 mb-1">A v4 está em pré-lançamento</p>
-                        <p class="text-sm text-gray-700 mb-3">A v4.1.1 é a prévia pública da evolução da linha Java, publicada pela Cara Core em 22/12/2026. Não é o mesmo corte deste piloto.</p>
+                        <p class="font-semibold text-gray-900 mb-1">A 3.2.12 Free segue no ar</p>
+                        <p class="text-sm text-gray-700 mb-3">É a versão anterior do PDV Java, ainda oferecida pela loja do PDV com limites próprios. Para operar hoje, a linha recomendada é a v4.1.1.</p>
                         <a href="https://pdv.caracore.com.br/" rel="noopener" class="inline-flex items-center gap-2 text-emerald-800 font-semibold hover:underline"><i class="fas fa-code-branch" aria-hidden="true"></i> Ver a linha Java</a>
                     </div>
                 </div>
@@ -232,7 +256,7 @@
                     <h3 class="text-white font-bold mb-3">Contato</h3>
                     <ul class="space-y-2 text-sm">
                         <li><a href="mailto:suporte@caracore.com.br?subject=Feedback%20piloto%20PDV%20Rust" class="hover:text-white">Quero participar / dar feedback</a></li>
-                        <li><a href="https://pdv.caracore.com.br/" rel="noopener" class="hover:text-white">Loja PDV (Java) 3.2.12</a></li>
+                        <li><a href="https://pdv.caracore.com.br/" rel="noopener" class="hover:text-white">Loja PDV (Java) v4.1.1</a></li>
                         <li><a href="mailto:suporte@caracore.com.br" class="hover:text-white">suporte@caracore.com.br</a></li>
                     </ul>
                 </div>

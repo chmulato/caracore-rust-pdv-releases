@@ -25,7 +25,7 @@ alwaysApply: true
 
 ## Assets — sem CDN nem API externa
 
-- **CSS/JS:** apenas `assets/css/*` e `assets/js/*` (nada de Bootstrap, Google Fonts, jsDelivr, etc.).
+- **CSS/JS:** apenas `assets/css/*`, `assets/js/*` e os bundles vendorizados em `assets/vendor/*` (tailwind.css gerado pelo `npm run build:css` e o fontawesome). Nada de Bootstrap, Google Fonts, jsDelivr ou qualquer CDN.
 - **Release na página Download:** `assets/data/release-latest.json` (manifesto estático na vitrine). **Não** chamar `api.github.com` no navegador.
 - Ao publicar binários no GitHub: atualizar `release-latest.json` com `tag_name`, `html_url` e `assets[]` (nomes + `browser_download_url`).
 

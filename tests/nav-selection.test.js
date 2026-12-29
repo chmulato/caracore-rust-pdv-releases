@@ -47,6 +47,21 @@ const INDEXABLE = [
 const STYLED = INDEXABLE.concat("404.html");
 const NOINDEX = ["404.html", "comparacao.html", "pwa-local.html",
   "wiki/index.html", "wiki/projeto-pdv.html"];
+// Toda folha HTML publicada: as 12 da raiz de docs/ mais os dois stubs do wiki.
+const ALL_SHEETS = fs.readdirSync(DOCS).filter((f) => f.endsWith(".html")).concat(
+  fs.readdirSync(path.join(DOCS, "wiki")).filter((f) => f.endsWith(".html"))
+    .map((f) => "wiki/" + f)
+);
+
+// As cinco frases que a rota editorial exige em todo texto de cabeçalho que descreve o piloto.
+const ROTA = ["v0.1.4", "PDV v5", "06/04/2028", "meta de engenharia", "não data contratada"];
+// Chaves que comparacao.html herda de index.html — o alvo do seu próprio canonical.
+const MIRROR = [
+  ["property", "og:title"], ["property", "og:description"], ["property", "og:type"],
+  ["property", "og:url"], ["property", "og:locale"], ["property", "og:image"],
+  ["property", "og:image:width"], ["property", "og:image:height"],
+  ["property", "og:site_name"], ["name", "twitter:card"], ["name", "theme-color"],
+];
 
 const OG_CARD = path.join(DOCS, "assets", "img", "og-pdv-rust-1200x630.png");
 const OG_CARD_URL = "https://pdv-rust.caracore.com.br/assets/img/og-pdv-rust-1200x630.png";
@@ -143,6 +158,14 @@ describe("theme-color — um valor só em toda a vitrine", () => {
   test("o background_color do manifest continua o navy do herói", () => {
     expect(JSON.parse(manifestSource).background_color).toBe("#0b1f3a");
   });
+
+  test("toda folha que declara theme-color declara o verde da casa — 12 folhas, um valor só", () => {
+    const declared = ALL_SHEETS.filter((name) => metaContent(name, "name", "theme-color"));
+    expect(declared.length).toBe(12);
+    declared.forEach((name) => {
+      expect([name, metaContent(name, "name", "theme-color")]).toEqual([name, THEME_COLOR]);
+    });
+  });
 });
 
 // ─── 3. HTML — SEO das 9 indexáveis ─────────────────────────────────────────
@@ -165,7 +188,17 @@ describe("SEO — título e description das 9 folhas indexáveis", () => {
   test("toda description nomeia o piloto, a rota da v5 e a meta de engenharia", () => {
     INDEXABLE.forEach((name) => {
       const d = metaContent(name, "name", "description");
-      ["v0.1.4", "PDV v5", "06/04/2028", "meta de engenharia", "não data contratada"].forEach((frase) => {
+      ROTA.forEach((frase) => {
+        expect([name, d.includes(frase)]).toEqual([name, true]);
+      });
+    });
+  });
+
+  test("toda og:description nomeia a rota v5 e cabe em 160 caracteres", () => {
+    INDEXABLE.concat("comparacao.html").forEach((name) => {
+      const d = metaContent(name, "property", "og:description");
+      expect([name, typeof d, d.length <= 160]).toEqual([name, "string", true]);
+      ROTA.forEach((frase) => {
         expect([name, d.includes(frase)]).toEqual([name, true]);
       });
     });
@@ -401,5 +434,35 @@ describe("JS portal.js — setActiveNav (item único em destaque)", () => {
     const active = activeLinks();
     expect(active).toHaveLength(1);
     expect(active[0].textContent.trim()).toBe("Início");
+  });
+});
+
+// ─── 7. comparacao.html — stub que espelha o alvo do próprio canonical ───────
+
+describe("comparacao.html — metadata alinhada ao restante da vitrine", () => {
+  test("continua stub: noindex, refresh para index.html e canonical na raiz", () => {
+    const h = head("comparacao.html");
+    expect(metaContent("comparacao.html", "name", "robots")).toBe("noindex");
+    expect(h).toMatch(/<meta http-equiv="refresh" content="0; url=index\.html"/);
+    expect(h.match(/<link rel="canonical" href="([^"]+)"/)[1]).toBe("https://pdv-rust.caracore.com.br/");
+  });
+
+  test("o <title> e as 11 chaves do cartão são os mesmos de index.html", () => {
+    expect(title("comparacao.html")).toBe(title("index.html"));
+    MIRROR.forEach(([attr, key]) => {
+      expect([key, metaContent("comparacao.html", attr, key)])
+        .toEqual([key, metaContent("index.html", attr, key)]);
+    });
+  });
+
+  test("a description do stub cabe em 160 e nomeia a rota v5", () => {
+    const d = metaContent("comparacao.html", "name", "description");
+    expect(typeof d).toBe("string");
+    expect(d.length <= 160).toBe(true);
+    ROTA.forEach((frase) => expect([frase, d.includes(frase)]).toEqual([frase, true]));
+  });
+
+  test("o stub não linka CSS — continua sem folha de estilo", () => {
+    expect(head("comparacao.html")).not.toMatch(/<link rel="stylesheet"/);
   });
 });

@@ -11,9 +11,10 @@
   --brand-c: #0f766e;
 
   /* O portal usa --green/--green2 nos CTAs e destaques: aqui eles vem da paleta
-     verde da loja oficial. O gradiente do CTA escurece no extremo claro. */
+     verde da loja oficial. O CTA não usa mais --green: ver o comentário de .cta-btn. */
   --green: #059669;
   --green2: #10b981;
+  --cta-a: #047857;
 
   --grad-a: #059669;
   --grad-b: #0f766e;
@@ -54,9 +55,11 @@
 /* CTA do cabeçalho — estrutura e classes iguais nas lojas (PDV, Hub, CSO). */
 .cta-link { color: #374151; }
 .cta-link:hover { color: var(--green); }
-/* O extremo claro oficial (--green2, #10b981) daria 2,54:1 com o rótulo branco, então
-   o CTA fecha em --brand-c (#0f766e): os dois lados ficam acima de 3:1 com branco. */
-.cta-btn { background: linear-gradient(135deg, var(--green) 0%, var(--brand-c) 100%); }
+/* Rótulo branco a 16 px conta texto normal: exige 4,5:1. Medido em luminance relativo,
+   --green (#059669) dá 3,77:1 e --green2 (#10b981), 2,54:1, os dois abaixo do piso.
+   O CTA abre em --cta-a (#047857, 5,48:1) e fecha em --brand-c (#0f766e, 5,47:1);
+   no blend do gradiente, o pior ponto mede 5,45:1 (amostra a 25% entre os dois). */
+.cta-btn { background: linear-gradient(135deg, var(--cta-a) 0%, var(--brand-c) 100%); }
 
 .focus-ring:focus { outline: none; box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.35); }
 

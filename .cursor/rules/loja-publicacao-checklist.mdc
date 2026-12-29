@@ -29,7 +29,7 @@ Artefatos: NSIS `*-setup.exe`, MSI `*_pt-BR.msi`, ZIP piloto, `SHA256SUMS.txt`, 
 ## 3. Vitrine (só HTML + CHANGELOG)
 
 - [ ] `docs/*.html` — copy alinhada a `transparencia.html` se mudou free/Premium/PIX
-- [ ] `docs/download.html` + `releases.js` — MSI pt-BR prioritário
+- [ ] `docs/download.html` — MSI pt-BR prioritário, links estáticos da release na própria folha
 - [ ] `README.md` — versão vitrine vs binário
 - [ ] `CHANGELOG.md` — entrada da versão
 - [ ] **Sem** novos `.md` em `docs/`

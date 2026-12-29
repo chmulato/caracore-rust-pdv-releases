@@ -51,7 +51,7 @@ Não prometer features só da vitrine sem release correspondente.
 | `mercado.html` | Planos + tabela modalidades |
 | `primeiros-passos.html` | Passo 0 modalidade · **`#perfis`** = quem entra neste piloto |
 | `demonstracao.html` | Tour 4 passos |
-| `download.html` | Formatos + `releases.js` |
+| `download.html` | Formatos, links estáticos da release v0.1.4 |
 | `wiki/` | TI / projeto |
 
 Conteúdo `docs/`: **apenas HTML** comercial (+ assets). Raiz: `README.md` + `CHANGELOG.md`. Regra: `loja-conteudo.mdc`.
@@ -59,8 +59,8 @@ Conteúdo `docs/`: **apenas HTML** comercial (+ assets). Raiz: `README.md` + `CH
 ## Assets e JS
 
 - `assets/css/` — `portal-style.css` (base compartilhada byte a byte com a loja oficial), `pdv-rust-theme.css` (as cores desta linha) e `fonts.css`. `assets/vendor/tailwind.css` é gerado por `npm run build:css`; `assets/js/` traz o JS da vitrine.
-- `assets/js/releases.js` — API GitHub Releases
-- `assets/js/portal.js` — nav, downloads oficiais
+- `assets/js/demo-tour.js` — tour de 4 passos, carregado só por `demonstracao.html`
+- Não há mais `portal.js`, `releases.js` nem `download-page.js`: nenhuma folha os carregava. O menu mobile é o `<script>` inline de cada folha e a marca da página atual é `aria-current="page"` estático no nav.
 
 ## Download oficial
 
